@@ -1,0 +1,54 @@
+/* Component-specific styles for By Nass Beauty Lounge */
+
+.App {
+    background: #050505;
+    color: #FDFBF7;
+    min-height: 100vh;
+}
+
+/* Animated underline link */
+.link-underline {
+    position: relative;
+    display: inline-block;
+}
+.link-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background: #D4B2A7;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.6s cubic-bezier(0.33, 1, 0.68, 1);
+}
+.link-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Hover image zoom */
+.zoom-wrap { overflow: hidden; }
+.zoom-wrap img {
+    transition: transform 1.2s cubic-bezier(0.33, 1, 0.68, 1);
+}
+.zoom-wrap:hover img {
+    transform: scale(1.06);
+}
+
+/* Marquee */
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 40s linear infinite;
+}
+
+/* Tabs override */
+[role="tablist"] {
+    background: transparent !important;
+}

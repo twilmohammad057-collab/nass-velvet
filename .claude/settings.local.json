@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 30 npm start)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/ajv-keywords/package.json'\\).version\\)\")",
+      "Bash(npm why *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"console.log\\('ajv:', require\\('./node_modules/ajv/package.json'\\).version\\); console.log\\('ajv-keywords:', require\\('./node_modules/ajv-keywords/package.json'\\).version\\)\")",
+      "Bash(tasklist /fi \"PID eq 37016\")",
+      "Bash(tasklist)",
+      "Bash(PORT=3003 timeout 40 npm start)",
+      "Bash(node -e \"require\\('@supabase/supabase-js'\\); console.log\\('ok'\\)\")",
+      "Bash(timeout 150 npm run build)"
+    ]
+  }
+}

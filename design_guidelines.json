@@ -1,0 +1,143 @@
+{
+  "theme": "Dark",
+  "archetype": "Archetype 5 (Jewel & Luxury)",
+  "vibe": "High-end luxury minimalism, editorial beauty prestige, ultra-clean layout inspired by the structural precision of Linear and the spacious elegance of Apple.",
+  "colors": {
+    "background": {
+      "primary": "#050505",
+      "secondary": "#0A0A0A",
+      "overlay": "rgba(5, 5, 5, 0.4)"
+    },
+    "text": {
+      "primary": "#FDFBF7",
+      "secondary": "#A3A3A3",
+      "accent": "#D4B2A7"
+    },
+    "accents": {
+      "rose_gold": "#D4B2A7",
+      "editorial_nude": "#E8DCC4",
+      "border_subtle": "rgba(212, 178, 167, 0.15)"
+    }
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weights": ["400", "500", "italic"],
+      "usage": "H1, H2, H3. Use italic selectively for specific words to create an editorial feel."
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["300", "400"],
+      "usage": "Paragraphs, descriptions, standard text. High legibility."
+    },
+    "labels": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["500", "600"],
+      "usage": "Overlines, navigation, buttons, small caps. Use uppercase with wide tracking (tracking-[0.2em])."
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight",
+      "h3": "text-2xl",
+      "body": "text-base leading-relaxed text-[#A3A3A3]",
+      "label": "text-xs uppercase tracking-[0.2em]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Absolute breathing room with massive negative space. Use generous padding (py-24, py-32).",
+    "grid": "Mode A (Tetris Grid) for Gallery. Asymmetrical, interlocking sizes (col-span-4 vs col-span-8).",
+    "containers": "Max width 7xl, generous side padding (px-6 md:px-12)."
+  },
+  "surfaces": {
+    "navigation": "Crystal Glass variant. bg-[#050505]/60 backdrop-blur-2xl border-b border-[#D4B2A7]/10. Sticky top, disappears on scroll down, reappears on scroll up.",
+    "cards": "Cardless flat design. Use pure space or subtle 1px border (#D4B2A7/10) with no background, just the dark theme base.",
+    "modals": "Solid dark background (#0A0A0A) with #D4B2A7/20 borders. Minimalist close buttons."
+  },
+  "animations": {
+    "hero_title": "Framer Motion staggerChildren. Word-by-word reveal moving up from y: 40 with opacity: 0 to y: 0, opacity: 1, ease: [0.33, 1, 0.68, 1].",
+    "parallax": "Use framer-motion useScroll and useTransform for slow y-axis shifts on hero background images.",
+    "scroll_reveal": "Fade up with slight y displacement for sections and images.",
+    "hover_states": "Images scale gently (scale: 1.05) inside hidden overflow containers. Buttons crossfade border colors or reveal subtle glow."
+  },
+  "components": {
+    "buttons": "Flat rectangular or pill. Primary: bg-[#D4B2A7] text-[#050505]. Secondary: border border-[#D4B2A7]/30 text-[#FDFBF7] hover:border-[#D4B2A7].",
+    "tabs": "Shadcn Tabs heavily customized. Remove gray Vercel background. Make tab triggers transparent, text-[#A3A3A3], data-[state=active]:text-[#D4B2A7] data-[state=active]:border-b data-[state=active]:border-[#D4B2A7] rounded-none.",
+    "pricing_list": "Flex container with justify-between and items-end. Name on left, dotted border (flex-1 border-b border-dotted border-[#A3A3A3]/30 mx-4), Price on right.",
+    "forms": "Shadcn form. Flat inputs with border-b only (border-[#D4B2A7]/30), no background (bg-transparent), placeholder-[#A3A3A3]. Focus states glow slightly with #D4B2A7."
+  },
+  "media_assets": [
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/hero-1.jpg.png",
+      "category": "Hero Background",
+      "description": "Primary Hero Background Asset"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/hero-2.jpg.png",
+      "category": "Hero Secondary",
+      "description": "Secondary Hero Showcase (Brand Logo)"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/hero-3.jpg.png",
+      "category": "Hero Tertiary",
+      "description": "Tertiary Hero Showcase (Arches & Mirrors)"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/salon-decor.jpg.png",
+      "category": "Accent",
+      "description": "Decorative Lifestyle/Accent asset"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/hair-1.jpg.png",
+      "category": "Services",
+      "description": "Hair service image"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/nails-1.jpg.png",
+      "category": "Services",
+      "description": "Nails service image 1"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/nails-2.jpg.png",
+      "category": "Services",
+      "description": "Nails service image 2"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/nails-3.jpg.png",
+      "category": "Services",
+      "description": "Nails service image 3"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/nails-4.jpg.png",
+      "category": "Services",
+      "description": "Nails service image 4"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/nails-5.jpg.png",
+      "category": "Services",
+      "description": "Nails service image 5"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/cils-1.jpg.png",
+      "category": "Services",
+      "description": "Eyelashes service image 1"
+    },
+    {
+      "url": "https://fveasrldkddtzwspzgfg.supabase.co/storage/v1/object/public/SALON-IMAGES/cils-2.jpg.png",
+      "category": "Services",
+      "description": "Eyelashes service image 2"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. DO NOT USE PURPLE OR TEAL. Use the Rose-Gold (#D4B2A7) only as an accent.",
+    "Set the overall application background to Deep Velvet Midnight Black (#050505).",
+    "Install and use Framer Motion for cinematic reveal effects and 3D parallax hero image placements.",
+    "Implement the 'Nos Services' section using customized Shadcn Tabs. Remove the generic card look. Use clean lists with dotted leader lines for prices.",
+    "Prices menu to implement: cils 1D 250 DH ... mega volume 599 DH; manucure russe 150-399 DH; pédicure 184-392 DH.",
+    "The Gallery must be an editorial bento grid ('Tetris' mode) with overlapping elements, negative space, and a lightbox on click.",
+    "Include a 'Dark Canvas Footer' with py-32 padding. Feature 'BY NASS' in massive typography, address, WhatsApp (0660299190), Instagram (@bynassbeautylounge_), and a dark-styled map.",
+    "All interactive elements MUST have data-testid attributes.",
+    "Language: Premium French.",
+    "Typography: Import Playfair Display from Google Fonts for headings, use Inter for body and labels. Apply tracking-tight to headings and wide tracking to labels.",
+    "Ensure all provided Supabase URLs are used. Missing images should not use placeholders."
+  ]
+}
